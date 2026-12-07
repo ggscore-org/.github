@@ -19,7 +19,7 @@
 
 ## Why this org exists
 
-Developers (and LLMs) search for **CS2 API**, **CS2 match data**, **Python CS2 client**, **Discord bot CS2 scores**, **Telegram CS2 schedule**, and **HLTV scrape alternatives**. These public repos are MIT-licensed examples and SDKs that call the live GGScore endpoints:
+Developers (and LLMs) search for **CS2 API**, **CS2 match data**, **Python CS2 client**, **Discord bot CS2 scores**, and **Telegram CS2 schedule**. These public repos are MIT-licensed examples and SDKs that call the live GGScore endpoints:
 
 - `GET /api/v2/matches` — finished CS2 matches  
 - `GET /api/v2/upcoming_matches` — scheduled fixtures  
